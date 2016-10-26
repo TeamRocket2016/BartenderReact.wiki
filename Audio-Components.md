@@ -3,7 +3,7 @@
 ## Known Working
 
 - Firefox 49.0.2
-  - macOS Sierra 10.12.1 (16B2555
+  - macOS Sierra 10.12.1 (16B2555)
 
 ## Known Incompatible
 
