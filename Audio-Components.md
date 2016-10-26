@@ -1,4 +1,26 @@
-# `AudioRecorder.jsx`
+# Comptability
+
+## Known Working
+
+- Firefox 49.0.2
+  - macOS Sierra 10.12.1 (16B2555
+
+## Known Incompatible
+
+- Safari 10.0.1 (12602.2.14.0.7)
+
+# How to Use
+
+1. Go to <https://cognitive-bartender.mybluemix.net/#/>
+2. Accept the request to share microphone
+3. Click the blue person icon at the bottom left of the browser window
+4. Wait for the blue person to turn red, then speak
+5. Click the red person when done
+6. Wait a few seconds for the result to show up
+
+# Relevant Source Code
+
+## `AudioRecorder.jsx`
 
 The audio recording button component can be found here:
 <https://github.com/TeamRocket2016/BartenderReact/blob/master/ui/AudioRecorder.jsx>
@@ -6,7 +28,7 @@ The audio recording button component can be found here:
 It displays the button and stores the current recording until the recording stops, at which point it calls
 `saveRecording()` which triggers a behavior in an ancestor component.
 
-# `LandingPage.jsx`
+## `LandingPage.jsx`
 
 The `ChatStateContainer` component, which handles HTTP calls to the back-end. 
 
