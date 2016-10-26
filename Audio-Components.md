@@ -18,7 +18,7 @@
 5. Click the red person when done
 6. Wait a few seconds for the result to show up
 
-# Relevant Source Code
+# Relevant Front-End Source Code
 
 ## `AudioRecorder.jsx`
 
