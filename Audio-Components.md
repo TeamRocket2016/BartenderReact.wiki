@@ -42,3 +42,13 @@ The [`getSpeech`](https://github.com/TeamRocket2016/BartenderReact/blob/master/u
 function is used to play text-to-speech messages. It sends a POST to the back-end and expects in reply
 a URL to a temporarily cached audio file. The function then creates an audio object pointed at the temporary
 URL and plays it. 
+
+# Relevant Back-End Source Code
+
+## [`speech.js`](https://github.com/TeamRocket2016/BartenderNode/blob/164e655c3ac77c313bacd7644861afdd06440a12/api/speech.js)
+
+Calls and initializes the Bluemix NodeJS SDK Speech2Text and Text2Speech functions.
+
+## [`index.js`](https://github.com/TeamRocket2016/BartenderNode/blob/164e655c3ac77c313bacd7644861afdd06440a12/api/index.js#L34)
+
+Contains ExpressJS callbacks for piping audio to/from Bluemix API. 
